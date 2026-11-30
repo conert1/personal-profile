@@ -1,3 +1,6 @@
+// import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 // Scene
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x87ceeb);
@@ -41,14 +44,64 @@ const directionalLight = new THREE.DirectionalLight(0xffffff, 1);
 directionalLight.position.set(10, 20, 10);
 scene.add(directionalLight);
 
+// // Player
+// const player = new THREE.Mesh(
+// new THREE.BoxGeometry(1, 1, 1),
+// new THREE.MeshStandardMaterial({ color: 0xff0000 })
+// );
+
+
+
+
+// player.position.set(0, 0.5, 0);
+// scene.add(player);
+
+
+
+
+
+
+
+
+
+
 // Player
-const player = new THREE.Mesh(
-new THREE.BoxGeometry(1, 1, 1),
-new THREE.MeshStandardMaterial({ color: 0xff0000 })
+const player = new THREE.Group();
+player.position.set(0, 0, 0);
+scene.add(player);
+
+// Load 3D character
+const loader = new GLTFLoader();
+
+loader.load(
+    // "./models/threejs_humanoid.glb",
+    "./public/models/threejs_humanoid.glb",
+    (gltf) => {
+        const character = gltf.scene;
+
+        character.scale.set(1, 1, 1);
+
+        player.add(character);
+
+        console.log("Character loaded successfully");
+    },
+    undefined,
+    (error) => {
+        console.error("Error loading character:", error);
+    }
 );
 
-player.position.set(0, 0.5, 0);
-scene.add(player);
+
+
+
+
+
+
+
+
+
+
+
 
 // Movement settings
 const keys = {};
