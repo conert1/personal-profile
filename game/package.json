@@ -1,0 +1,29 @@
+{
+  "name": "executioner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "webpack"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/conert1/executioner.git"
+  },
+  "author": "Conert",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/conert1/executioner/issues"
+  },
+  "homepage": "https://github.com/conert1/executioner#readme",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "webpack": "^5.99.8",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "jasmine": "^5.8.0",
+    "jsdom": "^26.1.0"
+  }
+}
