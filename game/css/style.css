@@ -174,3 +174,16 @@ button{
   display: block;
   margin: 0 auto;
 }
+
+
+#pole,
+#head,
+#bbody,
+#legs,
+#stool {
+    display: none;
+}
+
+#get-lost-message{
+  margin-bottom: 20%;
+}

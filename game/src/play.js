@@ -139,6 +139,7 @@ class Hangman {
   gameOver() {
     document.getElementById("game-lost").style.display = "block";
     document.getElementById("restart").style.display = "block"
+    document.getElementById("game-lost-message").textContent = `the correct answer was ${this.word}`
     this.hideGraphics();
   }
 
