@@ -14,6 +14,14 @@ window.onload = function() {
 
     };
 
+    const themeBackgrounds = {
+  "tv-entertainment": "../pics/tv-entertainment.png",
+  technology: "pics/default.webp",
+  science: "pics/legs.png",
+  earth: "pics/earth.png",
+  other: "pics/default.png"
+};
+
 let globalTheme;
 
 function themeSelector(theme) {
@@ -49,11 +57,31 @@ function initializePlay(selectedTheme) {
 document.querySelectorAll("#theme button").forEach((button) => {
   button.addEventListener("click", () => {
 
+    
+
     const theme = button.id;
     const selectedTheme = themeSelector(theme);
 
     const display = initializePlay(selectedTheme);
     let hang = new Hangman(selectedTheme, display, globalTheme);
+
+
+
+
+     // Change background according to selected theme
+    document.body.style.backgroundImage =
+      `url("${themeBackgrounds[theme]}")`;
+      console.log(`------------------------          ------------------       --------------------- 777777777777777 555555555555  url("${themeBackgrounds[theme]}")`)
+
+    // const selectedTheme = themeSelector(theme);
+
+    // const display = initializePlay(selectedTheme);
+    // let hang = new Hangman(selectedTheme, display, globalTheme);
+
+    window.currentHangmanGame = hang;
+
+
+
 
     // Optionally store hang for future gameplay input
     window.currentHangmanGame = hang;
@@ -77,7 +105,7 @@ document.querySelectorAll("#theme button").forEach((button) => {
   });
 
        document.getElementById("restart").addEventListener("click", () => {
-    window.currentHangmanGame.restartGame();
+    // window.currentHangmanGame.restartGame();
     // console.log("-------------------------------------------")
     window.location.reload();
 });

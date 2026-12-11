@@ -1,7 +1,14 @@
 body {
   text-align: center;
   /* height: 100vh; */
-  background-image: url("../pics/background.jpg");
+  background-image: url("../pics/Colorful\ Cartoon\ Game\ Hub\ Background.png");
+
+    text-align: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 
 #theme{
