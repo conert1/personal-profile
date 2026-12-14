@@ -17,7 +17,7 @@ window.onload = function() {
     const themeBackgrounds = {
   "tv-entertainment": "../pics/tv-entertainment.png",
   technology: "pics/default.webp",
-  science: "pics/legs.png",
+  science: "pics/science.png",
   earth: "pics/earth.png",
   other: "pics/default.png"
 };
