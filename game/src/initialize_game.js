@@ -15,11 +15,11 @@ window.onload = function() {
     };
 
     const themeBackgrounds = {
-  "tv-entertainment": "../pics/tv-entertainment.png",
-  technology: "pics/default.webp",
-  science: "pics/science.png",
-  earth: "pics/earth.png",
-  other: "pics/default.png"
+  "tv-entertainment": "pics/tv.webp",
+  technology: "pics/science.webp",
+  science: "pics/sci.webp",
+  earth: "pics/earth.webp",
+  other: "pics/2.webp"
 };
 
 let globalTheme;
